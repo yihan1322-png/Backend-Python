@@ -4,7 +4,7 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from faiss_service import FaissService  
 
-JSONL_PATH = os.getenv("POLICY_JSONL_PATH", "policies.jsonl")
+JSONL_PATH = os.getenv("POLICY_JSONL_PATH", "imperial_policies.jsonl")
 
 app = FastAPI(
     title="Policy FAISS Search Service",
